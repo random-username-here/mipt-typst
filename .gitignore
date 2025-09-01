@@ -1,0 +1,5 @@
+build/
+*.pdf
+
+# No homework
+hw/
