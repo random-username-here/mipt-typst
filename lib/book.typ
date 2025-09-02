@@ -3,6 +3,7 @@
 /// 
 
 #import "sym.typ": *
+#import "block.typ": *
 #import "theme.typ": theme
 
 #let book-titlepage(title, fields, message) = {
@@ -87,6 +88,14 @@
     show heading: it => text(font: theme.heading_font, it)
     
     chapter-title(title, message, time)
+
+    if sys.inputs.mode == "chapter" {
+        // Preview mode
+        outline(
+            title: [ Содержание ]
+        )
+        v(2em)
+    }
 
     it
 }

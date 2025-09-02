@@ -59,10 +59,19 @@
 /// Operator shorthands
 #let prod       = math.product
 #let int        = math.integral
+#let iint       = math.integral.double
+#let iiint      = math.integral.triple
+#let iiiint     = math.integral.quad
 #let xx         = sym.times
 #let pm         = sym.plus.minus
 #let void       = sym.emptyset
 #let sdiff      = $op(triangle)$ // symmetric difference, for sets
+#let uu         = sym.union
+#let uuu        = sym.union.big
+#let nn         = sym.inter
+#let nnn        = sym.inter.big
+#let sup        = sym.supset
+#let sub        = sym.subset
 
 /// Epsilon shorthand
 #let eps        = sym.epsilon
@@ -70,6 +79,9 @@
 // Properly spaced quantors
 #let forall     = $ #h(0.5em) #math.forall $
 #let exists     = $ #h(0.5em) #math.exists $
+
+#let ub(t, b) = math.underbracket(t, b)
+#let ob(t, b) = math.overbracket(t, b)
 
 ///---------------------------------------------------------
 /// Functions

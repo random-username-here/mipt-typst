@@ -49,6 +49,7 @@ info:
 ###
 ### Build chapters in watch mode when editing
 ###
+.PHONY: $(CHAPTER_OUTPUTS)
 $(CHAPTER_OUTPUTS) : build/%.pdf : %/doc.typ
 	@mkdir -p build
 	typst watch $< $@ $(TYPST_ARGS) --input 'mode=chapter' --open
